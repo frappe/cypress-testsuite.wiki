@@ -29,6 +29,23 @@ Quotation :
 * - Item price with Margin and Discount
 * - Include taxes in the basic rate of item and check values
 
+Customers: 
+
+* Standard Customers
+* Customers for GST
+* Customers for Sales
+* Customers for Sales Partners
+
+Contacts 
+* Standard Contacts
+* Contacts linked to DocTypes
+* Contacts synced with Google
+
+Address 
+* Standard Address
+* Address for GST
+* Address for Company
+
 Item: 
 
 * Item creation for Purchase : Item code added —> UOM to be added —> Company field —> Is Purchase checked 
