@@ -1,4 +1,4 @@
-* Request for Quotation:
+## Request for Quotation:
 
 Creation via 
 Individually 
@@ -10,7 +10,7 @@ Submitted Material Request
 * Can view Supplier Quotation(if created against it)
 
 
-Supplier Quotation:
+## Supplier Quotation
 
 Creation via
 * Individually
@@ -23,7 +23,7 @@ Can Generate:
 * Quotation
 * Subscription
 
-* Purchase Order
+## Purchase Order
 
 Creation via:
 * Individually
