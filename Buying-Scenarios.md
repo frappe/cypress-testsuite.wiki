@@ -25,6 +25,11 @@ Can Generate:
 
 ## Purchase Order
 
+- Purchase Order for a supplier and company's Shipping Address
+- Purchase Order in a foreign currency
+- Purchase Order for sub-contracting
+- Purchase Order for drop-shipping
+
 Creation via:
 * Individually
 * Supplier Quotation
